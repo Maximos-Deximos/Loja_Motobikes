@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Honda XRE 300 Sahara">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2129"/>
+      <stop offset="1" stop-color="#080a0d"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bf0603"/>
+      <stop offset="1" stop-color="#7a0403"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#bf0603" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#bf0603" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="645" cy="145" r="255" fill="url(#glow)"/>
+  <path d="M40 505 H760" stroke="#232a32" stroke-width="2"/>
+  <ellipse cx="400" cy="508" rx="320" ry="16" fill="#000" opacity=".42"/>
+
+  <!-- rodas -->
+  <circle cx="215" cy="430" r="103" fill="#0b0d10" stroke="#2b333c" stroke-width="17"/>
+  <circle cx="215" cy="430" r="59" fill="#151a20" stroke="#3b444e" stroke-width="8"/>
+  <circle cx="215" cy="430" r="11" fill="#56616d"/>
+  <circle cx="600" cy="430" r="103" fill="#0b0d10" stroke="#2b333c" stroke-width="17"/>
+  <circle cx="600" cy="430" r="59" fill="#151a20" stroke="#3b444e" stroke-width="8"/>
+  <circle cx="600" cy="430" r="11" fill="#56616d"/>
+
+  <!-- chassi -->
+  <g fill="none" stroke="#69747f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M215 430 L365 426 L415 335"/>
+    <path d="M415 335 L512 302"/>
+    <path d="M600 430 L548 308"/>
+  </g>
+
+  <!-- motor -->
+  <rect x="382" y="340" width="122" height="86" rx="17" fill="#262d35" stroke="#3b444e" stroke-width="4"/>
+  <path d="M395 378 H490 M395 398 H470" stroke="#4b5560" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="438" cy="358" r="8" fill="#59646f"/>
+
+  <!-- escapamento -->
+  <path d="M472 406 C545 423 590 416 668 396" fill="none" stroke="#98a3ad" stroke-width="17" stroke-linecap="round"/>
+  <path d="M640 401 L676 393" stroke="#d7dde2" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- tanque -->
+  <path d="M400 303 C442 271 502 271 542 294 L556 336 C514 358 448 358 407 340 Z" fill="url(#body)"/>
+  <path d="M421 307 C456 288 500 288 530 300" fill="none" stroke="#fff" stroke-opacity=".32" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- banco e rabeta -->
+  <path d="M316 304 C349 286 393 286 416 300 L410 326 C377 337 340 334 319 324 Z" fill="#171c22" stroke="#2b333c" stroke-width="3"/>
+  <path d="M300 312 L332 300 L340 318 L307 331 Z" fill="url(#body)"/>
+
+  <!-- garfo -->
+  <path d="M536 316 L574 428 M562 314 L600 428" stroke="#a7b1ba" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- guidão e farol -->
+  <path d="M526 288 L566 262 L602 278" fill="none" stroke="#2b333c" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="589" cy="288" r="24" fill="#ffe9b5" opacity=".92"/>
+  <circle cx="589" cy="288" r="35" fill="none" stroke="#3c4651" stroke-width="7"/>
+
+  <!-- retrovisor -->
+  <path d="M562 252 L547 232 M547 232 L533 239" fill="none" stroke="#6b7683" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- pedaleiras e detalhe -->
+  <path d="M430 430 L470 430" stroke="#4b5560" stroke-width="7" stroke-linecap="round"/>
+  <path d="M330 430 L285 442" stroke="#4b5560" stroke-width="7" stroke-linecap="round"/>
+
+  <text x="52" y="560" fill="#7e8995" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="600">Honda XRE 300 Sahara</text>
+</svg>

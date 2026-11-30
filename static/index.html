@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rota 2 Motopeças | Motos, peças e acessórios</title>
+  <meta name="description" content="Loja online Rota 2 Motopeças: motocicletas novas, peças, pneus, capacetes e acessórios com atendimento em São Paulo.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#catalogo">Ir para o catálogo</a>
+
+  <header class="site-header">
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <span>Av. das Motos, 1024 — São Paulo/SP</span>
+        <span>Seg a sáb, 8h às 18h · (11) 4002-8922</span>
+      </div>
+    </div>
+
+    <div class="container header-main">
+      <a class="logo" href="/" aria-label="Rota 2 Motopeças — página inicial">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="44" height="44">
+            <circle cx="24" cy="24" r="22" fill="#e63946"/>
+            <path d="M12 29h10l5-9h7l3 9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="32" r="4" fill="none" stroke="#fff" stroke-width="3"/>
+            <circle cx="35" cy="32" r="4" fill="none" stroke="#fff" stroke-width="3"/>
+          </svg>
+        </span>
+        <span class="logo__text">Rota 2<small>Motopeças</small></span>
+      </a>
+
+      <form class="search" id="form-busca" role="search">
+        <label class="sr-only" for="busca">Buscar no catálogo</label>
+        <input id="busca" type="search" placeholder="Busque por moto, peça ou acessório..." autocomplete="off">
+        <button type="submit" aria-label="Buscar">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="m16 16 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </form>
+
+      <button class="cart-button" id="abrir-carrinho" type="button">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+          <path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 2-1.6L21.5 7H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="10" cy="20" r="1.4" fill="currentColor"/>
+          <circle cx="18" cy="20" r="1.4" fill="currentColor"/>
+        </svg>
+        <span class="cart-button__label">Carrinho</span>
+        <span class="badge" id="carrinho-badge">0</span>
+      </button>
+    </div>
+
+    <nav class="categorias-nav" aria-label="Categorias">
+      <div class="container categorias-nav__inner" id="categorias-nav"></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow">Desde 2009 sobre duas rodas</p>
+          <h1>Sua próxima moto<br><span>começa aqui.</span></h1>
+          <p class="hero__sub">
+            Motos novas, peças originais e acessórios para todos os estilos.
+            Encontre o que sua moto precisa e receba em casa.
+          </p>
+          <div class="hero__actions">
+            <button class="btn btn--primary" type="button" data-categoria="Motocicletas">Ver motos</button>
+            <button class="btn btn--ghost" type="button" data-categoria="Peças">Explorar peças</button>
+          </div>
+          <ul class="hero__stats">
+            <li><strong>+1.200</strong><span>clientes atendidos</span></li>
+            <li><strong>15 anos</strong><span>de estrada</span></li>
+            <li><strong>4,9/5</strong><span>avaliação dos clientes</span></li>
+          </ul>
+        </div>
+        <div class="hero__art">
+          <img src="img/moto-cb300f.svg" alt="Motocicleta esportiva azul em destaque">
+          <div class="hero__art-card">
+            <span>Destaque da semana</span>
+            <strong>CB 300F Twister</strong>
+            <small>a partir de 12x de R$ 2.332,50</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Vantagens da loja">
+      <div class="container benefits__grid">
+        <div class="benefit">
+          <span class="benefit__icon" aria-hidden="true">🏍️</span>
+          <div><strong>Test ride grátis</strong><small>Agende na loja física</small></div>
+        </div>
+        <div class="benefit">
+          <span class="benefit__icon" aria-hidden="true">🚚</span>
+          <div><strong>Entrega rápida</strong><small>Grátis acima de R$ 299</small></div>
+        </div>
+        <div class="benefit">
+          <span class="benefit__icon" aria-hidden="true">💳</span>
+          <div><strong>Até 12x sem juros</strong><small>Nos cartões participantes</small></div>
+        </div>
+        <div class="benefit">
+          <span class="benefit__icon" aria-hidden="true">🔧</span>
+          <div><strong>Oficina própria</strong><small>Instalação com garantia</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalogo container" id="catalogo">
+      <div class="catalogo__head">
+        <div>
+          <p class="eyebrow">Catálogo</p>
+          <h2 id="titulo-catalogo">Todos os produtos</h2>
+        </div>
+        <p class="muted" id="resultado-info" aria-live="polite"></p>
+      </div>
+
+      <div class="filtros">
+        <div class="chips" id="chips-categorias" role="group" aria-label="Filtrar por categoria"></div>
+        <div class="filtros__selects">
+          <label class="select-field">
+            <span>Minha moto</span>
+            <select id="filtro-moto">
+              <option value="">Todas as motos</option>
+            </select>
+          </label>
+          <label class="select-field">
+            <span>Ordenar por</span>
+            <select id="ordenar">
+              <option value="padrao">Relevância</option>
+              <option value="preco_asc">Menor preço</option>
+              <option value="preco_desc">Maior preço</option>
+              <option value="nome">Nome A–Z</option>
+              <option value="novidades">Novidades</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="grid-produtos" id="grid-produtos" aria-live="polite"></div>
+
+      <div class="catalogo__more">
+        <button class="btn btn--ghost" id="carregar-mais" type="button" hidden>Carregar mais produtos</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="logo logo--footer" href="/">
+          <span class="logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="40" height="40">
+              <circle cx="24" cy="24" r="22" fill="#e63946"/>
+              <path d="M12 29h10l5-9h7l3 9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="16" cy="32" r="4" fill="none" stroke="#fff" stroke-width="3"/>
+              <circle cx="35" cy="32" r="4" fill="none" stroke="#fff" stroke-width="3"/>
+            </svg>
+          </span>
+          <span class="logo__text">Rota 2<small>Motopeças</small></span>
+        </a>
+        <p class="footer__about">Motos, peças e acessórios com procedência e atendimento de quem entende de estrada.</p>
+      </div>
+      <div>
+        <h3>Loja</h3>
+        <p>Av. das Motos, 1024<br>São Paulo/SP · CEP 01000-000</p>
+        <p>(11) 4002-8922<br>contato@rota2motopecas.com.br</p>
+      </div>
+      <div>
+        <h3>Horários</h3>
+        <p>Segunda a sexta: 8h às 18h<br>Sábado: 8h às 13h<br>Domingo: fechado</p>
+      </div>
+      <div>
+        <h3>Pagamento</h3>
+        <p>Cartão de crédito em até 12x<br>Pix com 5% de desconto<br>Boleto à vista</p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 Rota 2 Motopeças. Projeto de demonstração.</span>
+      <span>Feito com FastAPI + SQLite</span>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+
+  <aside class="carrinho" id="carrinho" aria-hidden="true" aria-labelledby="titulo-carrinho">
+    <header class="carrinho__head">
+      <div>
+        <p class="eyebrow">Seu pedido</p>
+        <h2 id="titulo-carrinho">Carrinho</h2>
+      </div>
+      <button class="icon-button" id="fechar-carrinho" type="button" aria-label="Fechar carrinho">✕</button>
+    </header>
+
+    <div class="carrinho__itens" id="carrinho-itens"></div>
+
+    <div class="carrinho__footer">
+      <div class="total-row">
+        <span>Total</span>
+        <strong id="carrinho-total">R$ 0,00</strong>
+      </div>
+
+      <form id="form-checkout" class="checkout" novalidate>
+        <p class="checkout__title">Finalizar pedido</p>
+        <label>
+          <span>Nome completo</span>
+          <input type="text" name="nome" id="cliente-nome" required minlength="2" placeholder="Seu nome">
+        </label>
+        <label>
+          <span>Telefone / WhatsApp</span>
+          <input type="tel" name="telefone" id="cliente-telefone" required minlength="8" placeholder="(11) 90000-0000">
+        </label>
+        <label>
+          <span>E-mail</span>
+          <input type="email" name="email" id="cliente-email" required placeholder="voce@email.com">
+        </label>
+        <button class="btn btn--primary btn--full" type="submit" id="finalizar-pedido">
+          <span id="finalizar-label">Finalizar pedido</span>
+        </button>
+        <p class="checkout__note">Pagamento combinado na loja ou por WhatsApp. Projeto de demonstração, sem cobrança real.</p>
+      </form>
+    </div>
+  </aside>
+
+  <dialog class="modal" id="modal-produto" aria-labelledby="modal-produto-titulo">
+    <button class="icon-button modal__close" type="button" data-fechar aria-label="Fechar detalhes">✕</button>
+    <div id="modal-produto-conteudo"></div>
+  </dialog>
+
+  <dialog class="modal modal--confirmacao" id="modal-confirmacao">
+    <div id="modal-confirmacao-conteudo"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <p class="noscript">Ative o JavaScript para navegar no catálogo e finalizar seu pedido.</p>
+  </noscript>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

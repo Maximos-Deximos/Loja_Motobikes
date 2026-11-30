@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Capacete de motociclista">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2129"/>
+      <stop offset="1" stop-color="#080a0d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#3f9bd8" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#3f9bd8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b7c1ca"/>
+      <stop offset=".5" stop-color="#7a8691"/>
+      <stop offset="1" stop-color="#454f59"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="290" r="300" fill="url(#glow)"/>
+  <ellipse cx="400" cy="530" rx="250" ry="16" fill="#000" opacity=".4"/>
+  
+  <path d="M205 392 C205 204 294 104 400 104 C506 104 595 204 595 392 L566 454 H234 Z" fill="#202832" stroke="#3d4853" stroke-width="7"/>
+  <path d="M246 385 C246 230 318 152 400 152 C482 152 554 230 554 385 Z" fill="#2b3641"/>
+  <path d="M262 338 C300 286 500 286 538 338 L526 390 C484 420 316 420 274 390 Z" fill="#10151a" stroke="#59646f" stroke-width="6"/>
+  <path d="M282 328 C330 296 470 296 518 328" fill="none" stroke="#8ea0b0" stroke-width="9" stroke-linecap="round" opacity=".65"/>
+  <path d="M234 437 H566 L552 472 H248 Z" fill="#151b22" stroke="#3d4853" stroke-width="4"/>
+  <path d="M330 186 L400 164 L470 186" fill="none" stroke="#e63946" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="400" cy="460" r="12" fill="#e63946"/>
+  <text x="60" y="555" fill="#7e8995" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="600">Capacetes</text>
+
+</svg>

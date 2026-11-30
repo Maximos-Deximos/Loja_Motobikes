@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Óleo lubrificante">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2129"/>
+      <stop offset="1" stop-color="#080a0d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#f1b51c" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#f1b51c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b7c1ca"/>
+      <stop offset=".5" stop-color="#7a8691"/>
+      <stop offset="1" stop-color="#454f59"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="290" r="300" fill="url(#glow)"/>
+  <ellipse cx="400" cy="530" rx="250" ry="16" fill="#000" opacity=".4"/>
+  
+  <rect x="343" y="92" width="114" height="58" rx="12" fill="#2e3842" stroke="#4b5560" stroke-width="5"/>
+  <path d="M292 182 C292 156 312 142 336 142 H464 C488 142 508 156 508 182 V466 C508 492 488 506 464 506 H336 C312 506 292 492 292 466 Z" fill="#1c242d" stroke="#3b454f" stroke-width="6"/>
+  <path d="M320 220 H480 V418 H320 Z" fill="#f1b51c"/>
+  <path d="M320 220 H480 V250 H320 Z" fill="#c28c05"/>
+  <text x="400" y="300" text-anchor="middle" fill="#1b1300" font-family="Segoe UI, system-ui, sans-serif" font-size="40" font-weight="800">10W30</text>
+  <text x="400" y="342" text-anchor="middle" fill="#1b1300" font-family="Segoe UI, system-ui, sans-serif" font-size="21" font-weight="600">SEMISSINTÉTICO</text>
+  <text x="400" y="380" text-anchor="middle" fill="#1b1300" font-family="Segoe UI, system-ui, sans-serif" font-size="20">1 LITRO</text>
+  <path d="M400 430 C378 458 370 472 370 486 C370 503 383 514 400 514 C417 514 430 503 430 486 C430 472 422 458 400 430 Z" fill="#e63946"/>
+  <text x="60" y="555" fill="#7e8995" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="600">Lubrificantes</text>
+
+</svg>

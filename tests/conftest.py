@@ -1,0 +1,6 @@
+"""Garante que o pacote ``app`` seja importável ao rodar pytest da raiz."""
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))

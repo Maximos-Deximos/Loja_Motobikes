@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Disco e pinça de freio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2129"/>
+      <stop offset="1" stop-color="#080a0d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e63946" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#e63946" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b7c1ca"/>
+      <stop offset=".5" stop-color="#7a8691"/>
+      <stop offset="1" stop-color="#454f59"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="290" r="300" fill="url(#glow)"/>
+  <ellipse cx="400" cy="530" rx="250" ry="16" fill="#000" opacity=".4"/>
+  
+  <circle cx="400" cy="300" r="168" fill="#121820" stroke="#2f3842" stroke-width="10"/>
+  <circle cx="400" cy="300" r="136" fill="none" stroke="url(#metal)" stroke-width="28"/>
+  <circle cx="400" cy="300" r="92" fill="#151b22" stroke="#3b454f" stroke-width="8"/>
+  <circle cx="400" cy="300" r="38" fill="#252e38" stroke="#46515c" stroke-width="6"/>
+  <circle cx="505.0" cy="300.0" r="7" fill="#0f1419"/><circle cx="490.9" cy="352.5" r="7" fill="#0f1419"/><circle cx="452.5" cy="390.9" r="7" fill="#0f1419"/><circle cx="400.0" cy="405.0" r="7" fill="#0f1419"/><circle cx="347.5" cy="390.9" r="7" fill="#0f1419"/><circle cx="309.1" cy="352.5" r="7" fill="#0f1419"/><circle cx="295.0" cy="300.0" r="7" fill="#0f1419"/><circle cx="309.1" cy="247.5" r="7" fill="#0f1419"/><circle cx="347.5" cy="209.1" r="7" fill="#0f1419"/><circle cx="400.0" cy="195.0" r="7" fill="#0f1419"/><circle cx="452.5" cy="209.1" r="7" fill="#0f1419"/><circle cx="490.9" cy="247.5" r="7" fill="#0f1419"/>
+  <path d="M455 175 C520 198 552 258 545 316 L493 306 C498 268 480 231 443 211 Z" fill="#e63946" stroke="#a32630" stroke-width="4"/>
+  <rect x="475" y="282" width="82" height="36" rx="14" fill="#e63946" stroke="#a32630" stroke-width="4"/>
+  <text x="60" y="555" fill="#7e8995" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="600">Sistema de freio</text>
+
+</svg>

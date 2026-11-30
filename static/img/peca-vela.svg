@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Vela de ignição iridium">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2129"/>
+      <stop offset="1" stop-color="#080a0d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e63946" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#e63946" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b7c1ca"/>
+      <stop offset=".5" stop-color="#7a8691"/>
+      <stop offset="1" stop-color="#454f59"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="290" r="300" fill="url(#glow)"/>
+  <ellipse cx="400" cy="530" rx="250" ry="16" fill="#000" opacity=".4"/>
+  
+  <rect x="360" y="106" width="80" height="150" rx="18" fill="#d9e0e6" stroke="#98a3ad" stroke-width="5"/>
+  <path d="M362 144 H438 M362 176 H438 M362 208 H438" stroke="#9aa5b0" stroke-width="7"/>
+  <rect x="336" y="256" width="128" height="76" rx="14" fill="url(#metal)" stroke="#59646f" stroke-width="5"/>
+  <path d="M356 270 V318 M376 270 V318 M396 270 V318 M416 270 V318 M436 270 V318" stroke="#4b5560" stroke-width="5"/>
+  <rect x="358" y="332" width="84" height="72" fill="#8a97a3" stroke="#59646f" stroke-width="4"/>
+  <path d="M358 348 H442 M358 364 H442 M358 380 H442" stroke="#5d6873" stroke-width="5"/>
+  <rect x="386" y="404" width="28" height="48" fill="#b7c1ca"/>
+  <path d="M400 452 L430 492" stroke="#e63946" stroke-width="9" stroke-linecap="round"/>
+  <path d="M430 470 L448 492" stroke="#d9e0e6" stroke-width="7" stroke-linecap="round"/>
+  <path d="M400 92 C378 92 360 110 360 132" fill="none" stroke="#e63946" stroke-width="7" stroke-linecap="round"/>
+  <text x="60" y="555" fill="#7e8995" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="600">Ignição</text>
+
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Baú e acessórios para moto">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2129"/>
+      <stop offset="1" stop-color="#080a0d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2ec27e" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#2ec27e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b7c1ca"/>
+      <stop offset=".5" stop-color="#7a8691"/>
+      <stop offset="1" stop-color="#454f59"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="290" r="300" fill="url(#glow)"/>
+  <ellipse cx="400" cy="530" rx="250" ry="16" fill="#000" opacity=".4"/>
+  
+  <rect x="232" y="238" width="336" height="228" rx="30" fill="#222b35" stroke="#46515c" stroke-width="7"/>
+  <rect x="250" y="204" width="300" height="90" rx="24" fill="#2c3741" stroke="#46515c" stroke-width="7"/>
+  <path d="M250 288 H550" stroke="#151b22" stroke-width="8"/>
+  <rect x="300" y="320" width="200" height="26" rx="8" fill="#e63946"/>
+  <rect x="352" y="360" width="96" height="16" rx="8" fill="#59646f"/>
+  <path d="M278 238 V466 M522 238 V466" stroke="#11171d" stroke-width="12" stroke-linecap="round"/>
+  <rect x="338" y="172" width="124" height="38" rx="18" fill="none" stroke="#8a97a3" stroke-width="10"/>
+  <circle cx="300" cy="420" r="10" fill="#e63946"/>
+  <circle cx="500" cy="420" r="10" fill="#e63946"/>
+  <text x="60" y="555" fill="#7e8995" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="600">Acessórios</text>
+
+</svg>
