@@ -114,3 +114,12 @@ Os testes cobrem catálogo, busca, filtro por moto, criação de pedido, baixa e
 ## Licença
 
 MIT — consulte [LICENSE](LICENSE).
+
+## Membros de equipe:
+```text
++-----------------+
+|      Nome       |
++-----------------+
+| Manoel Henrique |
+|  Ana Gabriela   |
++-----------------+
