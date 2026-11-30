@@ -122,4 +122,8 @@ MIT — consulte [LICENSE](LICENSE).
 +-----------------+
 | Manoel Henrique |
 |  Ana Gabriela   |
+| Wilton Ferreita |
+| Miguel Marques  |
+| Clara Beatriz   |
 +-----------------+
+```
